@@ -1,0 +1,39 @@
+
+# Node.js
+node_modules/
+dist/
+bundle/
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+typechain-types/
+types/
+.gas-snapshot
+snapshots/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI assistant local configuration
+.agents/
+.claude/
